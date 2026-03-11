@@ -1,0 +1,13 @@
+{
+  "employee": {
+    "firstName": "John",
+    "middleName": "A",
+    "lastName": "Smith",
+    "employeeId": "98765",
+    "jobTitle": "QA Engineer"
+  },
+  "invalidLogin": {
+    "username": "Admin",
+    "password": "wrongpassword"
+  }
+}
